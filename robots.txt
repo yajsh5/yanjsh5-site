@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yanjsh5.com/sitemap.xml
